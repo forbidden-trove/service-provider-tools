@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to **Service Provider Tools** will be documented in this file.
+
+## [1.0.0] - 2027-01-01
+### Added
+- Official **The Forbidden Trove** branding, logo, and Windows executable version metadata.
+- Controlled versioned CI/CD release pipeline verifying `version.py` matches `v*` git tags, producing `Service-Provider-Tools-Setup-v<version>.exe` and `SHA256SUMS.txt`.
+- Built-in GitHub Releases auto-updater (`forbidden-trove/service-provider-tools`) with SHA-256 checksum verification, silent Inno Setup upgrades, and preserved user settings/models in `%APPDATA%\TFT-Service-Provider-Tools`.
+- Real-time TFT Public Blacklist API lookup with `blacklisted` and Discord `linked` status (`CLEAN • LINKED`, `CLEAN • NOT LINKED`, `BLACKLISTED`), in-memory TTL caching, and in-flight request deduplication.
+- Zero-OpenCV multi-script ONNX CPU OCR engine supporting Latin, Cyrillic, Chinese (Simplified & Traditional), Japanese (Kanji/Hiragana/Katakana), and Korean (Hangul).
+- Drag-to-select OCR capture region overlay with 2-second highlight preview and Around Cursor mode.
+- Combat-safe passive right-click auto-trigger (PoE 2 focused only), click-through near-scan fade-out toasts, System Tray integration, and hybrid `!blacklist` clipboard support.
