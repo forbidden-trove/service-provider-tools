@@ -1,4 +1,4 @@
-"""Entry point for Service Provider Tools (Desktop Launcher GUI + headless CLI mode)."""
+"""Entry point for TFT Service Provider Tools (Desktop Launcher GUI + headless CLI mode)."""
 
 from __future__ import annotations
 
@@ -154,7 +154,7 @@ def run_headless_mode(cfg: dict[str, Any], config_path: Path, dpi_mode: str) -> 
         "[bold cyan]Admin[/bold cyan]",
         "Yes" if is_running_as_admin() else "No (run elevated if PoE 2 runs as Admin)",
     )
-    console.print(Panel(table, title="[bold gold1]Service Provider Tools (Headless)[/bold gold1]", border_style="gold3"))
+    console.print(Panel(table, title="[bold gold1]TFT Service Provider Tools (Headless)[/bold gold1]", border_style="gold3"))
 
     def _stop(_sig: int = 0, _frame: Any = None) -> None:
         toasts.close()
@@ -211,7 +211,7 @@ if __name__ == "__main__":
                 err_root = tk.Tk()
                 err_root.withdraw()
                 messagebox.showerror(
-                    "Service Provider Tools - Launch Error",
+                    "TFT Service Provider Tools - Launch Error",
                     f"An unexpected error occurred.\nSee log: {log_path}",
                 )
                 err_root.destroy()

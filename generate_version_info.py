@@ -49,9 +49,9 @@ VSVersionInfo(
             StringStruct('CompanyName', '{APP_PUBLISHER}'),
             StringStruct('FileDescription', '{APP_DESCRIPTION}'),
             StringStruct('FileVersion', '{ver_str}'),
-            StringStruct('InternalName', 'Service-Provider-Tools'),
+            StringStruct('InternalName', 'TFT-Service-Provider-Tools'),
             StringStruct('LegalCopyright', 'Copyright (c) {APP_PUBLISHER}'),
-            StringStruct('OriginalFilename', 'Service-Provider-Tools.exe'),
+            StringStruct('OriginalFilename', 'TFT-Service-Provider-Tools.exe'),
             StringStruct('ProductName', '{APP_NAME}'),
             StringStruct('ProductVersion', '{__version__}')
           ]

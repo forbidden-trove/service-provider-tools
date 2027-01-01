@@ -1,5 +1,5 @@
 # -*- mode: python ; coding: utf-8 -*-
-"""Ultra-slim PyInstaller spec for Service-Provider-Tools.exe (Zero OpenCV, Zero RapidOCR).
+"""Ultra-slim PyInstaller spec for TFT-Service-Provider-Tools.exe (Zero OpenCV, Zero RapidOCR).
 
 PP-OCRv5 multi-script ONNX models are downloaded once into %APPDATA%\\TFT-Service-Provider-Tools\\models
 on first launch and preserved across all future auto-updates.
@@ -77,7 +77,7 @@ exe = EXE(
     a.scripts,
     [],
     exclude_binaries=True,
-    name="Service-Provider-Tools",
+    name="TFT-Service-Provider-Tools",
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -100,5 +100,5 @@ coll = COLLECT(
     strip=False,
     upx=False,
     upx_exclude=[],
-    name="Service-Provider-Tools",
+    name="TFT-Service-Provider-Tools",
 )

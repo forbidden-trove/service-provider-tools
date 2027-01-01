@@ -61,7 +61,7 @@ class SystemTrayController:
             return False
 
         menu = pystray.Menu(
-            pystray.MenuItem("Open Service Provider Tools", lambda _icon, _item: self._on_open(), default=True),
+            pystray.MenuItem("Open TFT Service Provider Tools", lambda _icon, _item: self._on_open(), default=True),
             pystray.MenuItem("Select Capture Region", lambda _icon, _item: self._on_select_region()),
             pystray.MenuItem("Test Toast", lambda _icon, _item: self._on_test_toast()),
             pystray.Menu.SEPARATOR,
@@ -81,7 +81,7 @@ class SystemTrayController:
         self._icon = pystray.Icon(
             "tft-service-provider-tools",
             _load_tray_image(self._ico_path),
-            "Service Provider Tools",
+            "TFT Service Provider Tools",
             menu=menu,
         )
         self._icon.run_detached()

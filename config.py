@@ -1,4 +1,4 @@
-"""Configuration defaults, validation, and atomic JSON persistence for Service Provider Tools."""
+"""Configuration defaults, validation, and atomic JSON persistence for TFT Service Provider Tools."""
 
 from __future__ import annotations
 

@@ -1,6 +1,11 @@
 # Changelog
 
-All notable changes to **Service Provider Tools** will be documented in this file.
+All notable changes to **TFT Service Provider Tools** will be documented in this file.
+
+## [1.0.1] - 2027-01-02
+### Changed
+- Updated official application branding across UI, System Tray, executable metadata, and Windows installer to **TFT Service Provider Tools** (`TFT-Service-Provider-Tools.exe` / `TFT-Service-Provider-Tools-Setup-v1.0.1.exe`).
+- Added seamless in-place upgrade cleanup for legacy `v1.0.0` executable and shortcuts during auto-update.
 
 ## [1.0.0] - 2027-01-01
 ### Added

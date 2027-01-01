@@ -30,8 +30,8 @@ if __name__ == "__main__":
             root = tk.Tk()
             root.withdraw()
             messagebox.showerror(
-                "Service Provider Tools - Launch Error",
-                f"Failed to start Service Provider Tools.\nSee log: {log_path}",
+                "TFT Service Provider Tools - Launch Error",
+                f"Failed to start TFT Service Provider Tools.\nSee log: {log_path}",
             )
             root.destroy()
         except Exception:

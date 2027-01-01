@@ -1,5 +1,5 @@
 # Controlled versioned build script for Official TFT Service Provider Tools
-# Produces dist\Service-Provider-Tools-Setup-v<Version>.exe + dist\SHA256SUMS.txt
+# Produces dist\TFT-Service-Provider-Tools-Setup-v<Version>.exe + dist\SHA256SUMS.txt
 param(
     [string]$Version = ""
 )
@@ -27,11 +27,11 @@ Write-Host "[1/5] Generating Windows FileVersion metadata for v$Version..." -For
 & $py "generate_version_info.py" "build/file_version_info.txt" "$Version"
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-Write-Host "[2/5] Building Service-Provider-Tools.exe (Zero OpenCV)..." -ForegroundColor Cyan
-& $py -m PyInstaller --clean --noconfirm "Service-Provider-Tools.spec"
+Write-Host "[2/5] Building TFT-Service-Provider-Tools.exe (Zero OpenCV)..." -ForegroundColor Cyan
+& $py -m PyInstaller --clean --noconfirm "TFT-Service-Provider-Tools.spec"
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-$distApp = Join-Path $projDir "dist\Service-Provider-Tools"
+$distApp = Join-Path $projDir "dist\TFT-Service-Provider-Tools"
 Copy-Item (Join-Path $projDir "config.json") -Destination (Join-Path $distApp "config.json") -Force
 Copy-Item (Join-Path $projDir "README.md") -Destination (Join-Path $distApp "README.md") -Force
 if (Test-Path (Join-Path $projDir "LICENSE")) {
@@ -62,7 +62,7 @@ Write-Host "[4/5] Compiling single-file Windows Installer (LZMA2 Ultra)..." -For
 & $iscc "/DMyAppVersion=$Version" "installer.iss"
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-$setupExe = Join-Path $projDir "dist\Service-Provider-Tools-Setup-v$Version.exe"
+$setupExe = Join-Path $projDir "dist\TFT-Service-Provider-Tools-Setup-v$Version.exe"
 if (-not (Test-Path $setupExe)) {
     throw "Expected installer not found: $setupExe"
 }

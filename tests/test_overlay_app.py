@@ -401,9 +401,9 @@ class TestOcrClipboardAndOverlay(unittest.TestCase):
         self.assertFalse(is_newer_version("v1.2.0", "1.2.0"))
         self.assertFalse(is_newer_version("v1.1.9", "1.2.0"))
 
-        sha_line = "a" * 64 + "  Service-Provider-Tools-Setup-v1.1.0.exe\n"
+        sha_line = "a" * 64 + "  TFT-Service-Provider-Tools-Setup-v1.1.0.exe\n"
         self.assertEqual(
-            _parse_sha256sums(sha_line, "Service-Provider-Tools-Setup-v1.1.0.exe"),
+            _parse_sha256sums(sha_line, "TFT-Service-Provider-Tools-Setup-v1.1.0.exe"),
             "a" * 64,
         )
 
@@ -417,7 +417,7 @@ class TestOcrClipboardAndOverlay(unittest.TestCase):
                 "prerelease": False,
                 "assets": [
                     {
-                        "name": "Service-Provider-Tools-Setup-v1.1.0.exe",
+                        "name": "TFT-Service-Provider-Tools-Setup-v1.1.0.exe",
                         "browser_download_url": "https://example.invalid/setup.exe",
                         "size": 33_000_000,
                     },
@@ -431,7 +431,7 @@ class TestOcrClipboardAndOverlay(unittest.TestCase):
         )
         fake_sha_resp = mock.MagicMock(status_code=200, text=sha_line)
         with mock.patch("updater.requests.get", side_effect=[fake_release, fake_sha_resp]):
-            info = check_for_updates(current_version="1.0.0")
+            info = check_for_updates(current_version="1.0.1")
         self.assertIsNotNone(info)
         self.assertEqual(info.latest_version, "1.1.0")  # type: ignore[union-attr]
         self.assertEqual(info.sha256_expected, "a" * 64)  # type: ignore[union-attr]

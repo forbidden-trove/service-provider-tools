@@ -1,4 +1,4 @@
-# Service Provider Tools
+# TFT Service Provider Tools
 
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6)](#installation)
 [![Release](https://img.shields.io/github/v/release/forbidden-trove/service-provider-tools?color=C8A86B)](https://github.com/forbidden-trove/service-provider-tools/releases)
@@ -9,7 +9,7 @@ Official **The Forbidden Trove (TFT)** desktop toolkit and **click-through** in-
 ---
 
 ## Features
-- **Single-File Windows Installer (`Service-Provider-Tools-Setup.exe`, ~32 MB):** Installs cleanly per-user with Start Menu & Desktop shortcuts and standard Windows Uninstall — no Python setup required.
+- **Single-File Windows Installer (`TFT-Service-Provider-Tools-Setup.exe`, ~33 MB):** Installs cleanly per-user with Start Menu & Desktop shortcuts and standard Windows Uninstall — no Python setup required.
 - **Built-In Auto-Updater:** Checks `forbidden-trove/service-provider-tools` releases automatically on launch (and via **Check Updates**). Downloads the new installer, verifies `SHA256SUMS.txt`, upgrades silently, and relaunches while preserving your settings and OCR models in `%APPDATA%\TFT-Service-Provider-Tools`.
 - **Real-Time Blacklist + Discord Link Status:** Queries `GET https://api.tftrove.com/blacklist/check` with in-memory TTL caching (10 min Clean / 30 min Blacklisted) and shows color-coded click-through toasts beside the scanned region:
   - **Green (`CLEAN • LINKED`):** Not blacklisted and TFT Discord linked.
@@ -33,10 +33,10 @@ Official **The Forbidden Trove (TFT)** desktop toolkit and **click-through** in-
 ## Installation
 
 ### Option 1: Official Windows Installer (Recommended)
-1. Download **`Service-Provider-Tools-Setup-vX.Y.Z.exe`** from **[GitHub Releases](https://github.com/forbidden-trove/service-provider-tools/releases)**.
+1. Download **`TFT-Service-Provider-Tools-Setup-vX.Y.Z.exe`** from **[GitHub Releases](https://github.com/forbidden-trove/service-provider-tools/releases)**.
 2. Run the installer (per-user install, no UAC prompt needed).
-3. Launch **Service Provider Tools** — on first launch it downloads the multi-script OCR models (~41 MB) once and runs offline thereafter.
-   - *Tip:* If Path of Exile 2 runs **as Administrator**, run **Service Provider Tools** as Administrator too so Windows UIPI permits global hotkeys/clicks while PoE 2 is focused.
+3. Launch **TFT Service Provider Tools** — on first launch it downloads the multi-script OCR models (~41 MB) once and runs offline thereafter.
+   - *Tip:* If Path of Exile 2 runs **as Administrator**, run **TFT Service Provider Tools** as Administrator too so Windows UIPI permits global hotkeys/clicks while PoE 2 is focused.
 4. Run Path of Exile 2 in **Windowed** or **Windowed Fullscreen (Borderless)** mode.
 
 ### Option 2: Run from Source (Python 3.10+)
@@ -55,7 +55,7 @@ Releases are built strictly through GitHub Actions (`.github/workflows/release.y
 1. Bump `__version__` in `version.py` and document changes in `CHANGELOG.md`.
 2. Commit and push to `main`.
 3. Create and push the matching tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
-4. CI verifies the git tag matches `version.py`, runs the full test suite, embeds Windows FileVersion metadata, builds `Service-Provider-Tools-Setup-vX.Y.Z.exe` + `SHA256SUMS.txt`, and publishes the GitHub Release.
+4. CI verifies the git tag matches `version.py`, runs the full test suite, embeds Windows FileVersion metadata, builds `TFT-Service-Provider-Tools-Setup-vX.Y.Z.exe` + `SHA256SUMS.txt`, and publishes the GitHub Release.
 
 To build locally (requires [Inno Setup 6](https://jrsoftware.org/isinfo.php)):
 ```powershell

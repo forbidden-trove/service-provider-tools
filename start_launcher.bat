@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title Service Provider Tools
+title TFT Service Provider Tools
 
 set "VENV_DIR=%~dp0.venv"
 set "VENV_PY=%VENV_DIR%\Scripts\python.exe"
@@ -34,7 +34,7 @@ if not exist "%VENV_PY%" (
 )
 
 if "%~1"=="" (
-    start "" "%VENV_PYW%" "Service Provider Tools.pyw"
+    start "" "%VENV_PYW%" "TFT Service Provider Tools.pyw"
 ) else (
     "%VENV_PY%" main.py %*
     if errorlevel 1 pause

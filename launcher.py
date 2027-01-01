@@ -339,7 +339,7 @@ class LauncherApp:
 
         tk.Label(
             title_line,
-            text="SERVICE PROVIDER TOOLS",
+            text="TFT SERVICE PROVIDER TOOLS",
             bg=bg,
             fg=gold,
             font=("Segoe UI", 14, "bold"),
@@ -470,7 +470,7 @@ class LauncherApp:
             adm.pack(fill=tk.X, pady=(0, 10))
             tk.Label(
                 adm,
-                text="Tip: If PoE 2 runs as Administrator, run Service Provider Tools as Administrator too.",
+                text="Tip: If PoE 2 runs as Administrator, run TFT Service Provider Tools as Administrator too.",
                 bg="#1F1911",
                 fg="#D9BE82",
                 font=("Segoe UI", 8),
