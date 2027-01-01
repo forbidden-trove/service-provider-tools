@@ -190,4 +190,4 @@ def launch_installer_and_replace(installer_path: Path) -> None:
         close_fds=True,
         creationflags=creation_flags,
     )
-    os.environ["TFT_BC_UPDATING"] = "1"
+    os.environ["TFT_SPT_UPDATING"] = "1"
