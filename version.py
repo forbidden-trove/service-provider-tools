@@ -1,6 +1,6 @@
 """Single source of truth for application version, branding, and GitHub release metadata."""
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 APP_NAME = "TFT Service Provider Tools"
 APP_PUBLISHER = "The Forbidden Trove"
 APP_DESCRIPTION = "Official TFT Service Provider Tools for Path of Exile 2"

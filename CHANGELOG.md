@@ -2,6 +2,10 @@
 
 All notable changes to **TFT Service Provider Tools** will be documented in this file.
 
+## [1.0.2] - 2027-01-02
+### Changed
+- Replaced application icon (`app_icon.ico`) and launcher logo (`tft_logo.png`) with the new high-resolution official TFT emblem across window title bar, launcher header, System Tray, Desktop/Start Menu shortcuts, and Windows installer.
+
 ## [1.0.1] - 2027-01-02
 ### Changed
 - Updated official application branding across UI, System Tray, executable metadata, and Windows installer to **TFT Service Provider Tools** (`TFT-Service-Provider-Tools.exe` / `TFT-Service-Provider-Tools-Setup-v1.0.1.exe`).
